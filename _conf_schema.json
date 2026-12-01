@@ -1,0 +1,94 @@
+{
+  "api_token": {
+    "type": "string",
+    "description": "墨墨开放 API Token",
+    "default": "",
+    "secret": true,
+    "hint": "在墨墨背单词 App：我的 -> 更多设置 -> 实验功能 -> 开放 API 中获取（仅填写 Token 本体，不需要带 Bearer 前缀）。"
+  },
+  "default_notepad": {
+    "type": "string",
+    "description": "默认云词本（名称或 ID）",
+    "default": "",
+    "hint": "往词本加词/删词未指定词本时默认操作的云词本。可填词本名称（如 我的收藏）或 np- 开头的 ID；留空则自动使用「我的收藏」或第一个云词本。"
+  },
+  "default_advance_on_add": {
+    "type": "bool",
+    "description": "添加单词到学习规划时默认加入今日复习",
+    "default": true,
+    "hint": "开启后，添加单词进学习规划时默认设置 advance=true（一并提前到今日马上学习/复习，无等级限制）。"
+  },
+  "allow_write": {
+    "type": "bool",
+    "description": "允许写入与修改操作",
+    "default": true,
+    "hint": "关闭后所有添加、更新、删除类的工具和指令都会被拒绝，插件进入只读模式。"
+  },
+  "allow_delete_notepad": {
+    "type": "bool",
+    "description": "允许删除整个云词本",
+    "default": true,
+    "hint": "⚠️ 删除整个云词本不可恢复。若担心误删可关闭此项（关闭后仍可正常从云词本中删除单个单词，以及删除助记/例句/释义）。"
+  },
+  "private_only": {
+    "type": "bool",
+    "description": "仅限私聊使用",
+    "default": false,
+    "hint": "开启后在群聊中将拒绝调用墨墨工具和指令，避免个人学习数据暴露在群聊中。"
+  },
+  "allowed_users": {
+    "type": "list",
+    "description": "允许使用的用户 ID 列表",
+    "default": [],
+    "hint": "单人使用可填入自己的平台用户 ID；留空表示不限制，AstrBot 管理员始终允许。"
+  },
+  "request_timeout": {
+    "type": "int",
+    "description": "API 请求超时时间（秒）",
+    "default": 15,
+    "hint": "单次请求墨墨开放 API 的超时秒数，取值建议 5-60。"
+  },
+  "tool_groups": {
+    "type": "object",
+    "description": "🧰 LLM 工具组开关",
+    "default": {},
+    "items": {
+      "vocabulary": {
+        "type": "bool",
+        "description": "单词查询工具组（查词、批量查词）",
+        "hint": "包含 maimemo_lookup_word, maimemo_batch_lookup_words",
+        "default": true
+      },
+      "study": {
+        "type": "bool",
+        "description": "学习与复习工具组（今日进度、今日单词、学习记录/顽固词、加入今日复习、提前复习）",
+        "hint": "包含 maimemo_get_study_progress, maimemo_get_today_words, maimemo_query_study_records, maimemo_add_words_to_study, maimemo_advance_words_review",
+        "default": true
+      },
+      "notepad": {
+        "type": "bool",
+        "description": "云词本工具组（列表、详情、新建、更新、删除、词本加词、词本删词）",
+        "hint": "包含 maimemo_list_notepads, maimemo_get_notepad, maimemo_create_notepad, maimemo_update_notepad, maimemo_delete_notepad, maimemo_add_words_to_notepad, maimemo_remove_words_from_notepad",
+        "default": true
+      },
+      "note": {
+        "type": "bool",
+        "description": "助记工具组（查看、创建、更新、删除）",
+        "hint": "包含 maimemo_list_notes, maimemo_create_note, maimemo_update_note, maimemo_delete_note",
+        "default": true
+      },
+      "phrase": {
+        "type": "bool",
+        "description": "例句工具组（查看、创建、更新、删除）",
+        "hint": "包含 maimemo_list_phrases, maimemo_create_phrase, maimemo_update_phrase, maimemo_delete_phrase",
+        "default": true
+      },
+      "interpretation": {
+        "type": "bool",
+        "description": "释义工具组（查看、创建、更新、删除）",
+        "hint": "包含 maimemo_list_interpretations, maimemo_create_interpretation, maimemo_update_interpretation, maimemo_delete_interpretation",
+        "default": true
+      }
+    }
+  }
+}

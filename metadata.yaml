@@ -1,0 +1,31 @@
+name: astrbot_plugin_maimemo
+display_name: 墨墨背单词助手
+short_desc: 对接墨墨背单词官方开放 API，为 AstrBot 提供完整的单词管理 LLM 工具组与指令组。
+desc: |-
+  将墨墨背单词（MaiMemo）接入 AstrBot，打造自然语言与快捷指令双驱动的「单词助手」：
+  - 6 大 LLM 工具组（26 个细粒度工具），覆盖墨墨开放 API 全部读写接口：
+    单词查询、学习进度与今日复习、云词本与词库增删词、自定义助记、例句、释义。
+  - 完整指令组（/墨墨 或 /mm）及高频快捷指令（/添加单词、/删除单词、/今日进度、/今日单词、/查词、/提前复习）。
+  - 单人模式开箱即用，支持只读开关、云词本删除保护、私聊限制与用户白名单。
+version: 1.0.0
+author: maolbsMd
+repo: https://github.com/maolbsMd/astrbot_plugin_maimemo
+icon: logo.png
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - telegram
+  - wecom
+  - discord
+  - lark
+  - dingtalk
+  - slack
+  - kook
+  - webchat
+tags:
+  - 学习
+  - 英语
+  - 墨墨背单词
+  - 工具
+  - 单词助手
+astrbot_version: ">=4.0"
