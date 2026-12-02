@@ -20,7 +20,10 @@ https://github.com/maolbsMd/astrbot_plugin_maimemo
 
 在 AstrBot WebUI 的插件管理中配置：
 
-- `api_token`：墨墨开放 API Token（墨墨 App：`我的 -> 更多设置 -> 实验功能 -> 开放 API` 获取，仅填 Token 本体）
+- `api_token`：墨墨开放 API Token（墨墨 App：`我的 -> 更多设置 -> 实验功能 -> 开放 API` 获取，仅填 Token 本体）<img width="1186" height="1188" alt="a94d58aa3f02e32a4fe61ae6c14baa51" src="https://github.com/user-attachments/assets/6dd30715-3060-49d7-850a-39998a3528a8" /><img width="1188" height="1067" alt="4a590b8047bd617995bd4d163cc02fea" src="https://github.com/user-attachments/assets/2b8065c4-dd70-4efd-be0a-31a7e1a52660" /><img width="1143" height="936" alt="078ef981011a73f3d2c2edaf2b267b88" src="https://github.com/user-attachments/assets/44bbfa4a-aba0-47b4-b5a9-da2cbec514ba" />
+
+
+
 - `default_notepad`：默认云词本名称或 ID（留空自动定位「我的收藏」或第一个云词本）
 - `default_advance_on_add`：添加单词到学习规划时是否默认提前到今日复习（默认 `true`，无账号等级限制）
 - `allow_write`：是否允许写入与删除操作（关闭进入只读模式）
